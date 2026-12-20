@@ -21,7 +21,7 @@ export default function App() {
     { q: 'A que horas começa nossa operação ferroviária?', h: 'Prometo tentar não perder o horário. Não posso garantir o resto.', body: <><TimePicker value={d.time} onChange={v => setD({ ...d, time: v })} />{d.time && !timeOk && <p className="err" role="alert">Esse horário já passou. Trens não voltam no tempo.</p>}</> },
     { q: 'Onde vamos nos encontrar para fingir que estamos interessados apenas na geografia?', h: 'Bar, café, restaurante, parque. Só em São Paulo, por favor.', next: 'CALCULAR AS ROTAS', body: <PlaceSearch value={d.place} onChange={p => setD({ ...d, place: p })} /> },
     { q: 'DOIS PONTOS DE ORIGEM. UM DESTINO.', h: 'Calculando a distância entre você e uma excelente decisão. Não importa quantas baldeações sejam necessárias.', wide: true, body: <RouteMap data={d} /> },
-    { q: 'CONFIRMA ESSE EMBARQUE, GOSTOSO.', h: 'Você já escolheu o destino. Agora só falta confirmar se vai mesmo sair comigo.', body: <Confirm data={d} /> },
+    { q: 'CONFIRMA ESSE EMBARQUE???.', h: 'Você já escolheu o destino. Agora só falta confirmar se vai mesmo sair comigo.', body: <Confirm data={d} /> },
   ]
   const s = screens[step]
   return (
